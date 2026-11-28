@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "impactframe",
+  "version": "${version}",
+  "name": "Red & Black Impact Frame",
+  "description": "Triggers a red and black comic impact frame when hitting with a Mace.",
+  "authors": [
+    "You"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.impactframe.ImpactFrameMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
